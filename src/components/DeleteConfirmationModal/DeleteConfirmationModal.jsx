@@ -33,11 +33,7 @@ function DeleteConfirmationModal({ isOpen, onClose, onConfirm }) {
       onClick={handleOverlayClick}
     >
       <div className="modal__container modal__container_type_confirmation">
-        <button
-          type="button"
-          className="modal__close"          
-          onClick={onClose}
-        />
+        <button type="button" className="modal__close" onClick={onClose} />
         <p className="modal__confirmation-text">
           Are you sure you want to delete this item?
           <br />

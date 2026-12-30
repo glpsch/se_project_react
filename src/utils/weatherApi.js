@@ -49,7 +49,7 @@ export const getWeather = ({ latitude, longitude }, apiKey) =>
       weather.city = data.name;
       weather.temperature = {};
       weather.temperature.F = data.main.temp;
-      weather.temperature.C = Math.round((data.main.temp - 32) * 5 / 9);
+      weather.temperature.C = Math.round(((data.main.temp - 32) * 5) / 9);
       weather.type = getWeatherType(data.main.temp);
       weather.condition = getWeatherCondition(data);
       weather.isDay = isDaytime(data);

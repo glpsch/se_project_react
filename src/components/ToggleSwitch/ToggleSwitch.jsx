@@ -3,7 +3,9 @@ import TemperatureUnitContext from "../../contexts/TemperatureUnitContext";
 import "./ToggleSwitch.css";
 
 export default function ToggleSwitch() {
-  const { currentTemperatureUnit, handleToggleSwitchChange } = useContext(TemperatureUnitContext);
+  const { currentTemperatureUnit, handleToggleSwitchChange } = useContext(
+    TemperatureUnitContext
+  );
 
   return (
     <>
@@ -16,12 +18,16 @@ export default function ToggleSwitch() {
       />
       <label className="header__toggle-label" htmlFor="header__toggle-switch">
         <span
-          className={`header__toggle-letter ${currentTemperatureUnit === "F" ? "header__toggle-letter_active" : ""}`}
+          className={`header__toggle-letter ${
+            currentTemperatureUnit === "F" ? "header__toggle-letter_active" : ""
+          }`}
         >
           F
         </span>
         <span
-          className={`header__toggle-letter ${currentTemperatureUnit === "C" ? "header__toggle-letter_active" : ""}`}
+          className={`header__toggle-letter ${
+            currentTemperatureUnit === "C" ? "header__toggle-letter_active" : ""
+          }`}
         >
           C
         </span>

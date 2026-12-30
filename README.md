@@ -47,4 +47,3 @@ The project is currently in development
 - Like/favorite items
 - User authentication
 - Backend integration for persistent data storage
-

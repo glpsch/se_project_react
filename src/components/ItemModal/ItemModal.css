@@ -31,6 +31,9 @@
 .modal__container_type_image {
   overflow: hidden;
   padding: 0;
+  max-height: 90dvh;
+  display: flex;
+  flex-direction: column;
 }
 
 .modal__close {
@@ -41,7 +44,7 @@
   height: 20px;
   border: none;
   padding: 0;
-  cursor: pointer;  
+  cursor: pointer;
   background: transparent;
 }
 
@@ -53,7 +56,7 @@
   left: 0;
   width: 20px;
   height: 2px;
-  background-color: rgba(0, 0, 0, 0.3); 
+  background-color: rgba(0, 0, 0, 0.3);
 }
 
 .modal__close::before {
@@ -166,13 +169,15 @@
 .modal__image {
   width: 100%;
   display: block;
+  min-height: 0;
+  object-fit: cover;
 }
 
 .modal__footer {
   padding: 20px 32px 32px;
   display: flex;
   justify-content: space-between;
-  
+  flex-shrink: 0;
 }
 
 .modal__caption {
@@ -190,12 +195,12 @@
 }
 
 .modal__delete {
-color: #FF4D00;
-font-family: "Cabinet Grotesk Bold";
-font-size: 20px;
-line-height: 1.2;
-cursor: pointer;
-outline: none;
-border: none;
-background: transparent;
+  color: #ff4d00;
+  font-family: "Cabinet Grotesk Bold";
+  font-size: 20px;
+  line-height: 1.2;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background: transparent;
 }

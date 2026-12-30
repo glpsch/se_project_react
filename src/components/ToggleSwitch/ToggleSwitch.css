@@ -24,7 +24,8 @@
   border-color: #000;
 }
 
-.header__toggle-label:hover .header__toggle-letter:not(.header__toggle-letter_active) {
+.header__toggle-label:hover
+  .header__toggle-letter:not(.header__toggle-letter_active) {
   color: #000;
 }
 
@@ -43,7 +44,9 @@
   transition: transform 0.4s ease-in-out;
 }
 
-.header__toggle-checkbox:checked + .header__toggle-label .header__toggle-button {
+.header__toggle-checkbox:checked
+  + .header__toggle-label
+  .header__toggle-button {
   right: 0px;
   transform: translateX(28px);
 }
