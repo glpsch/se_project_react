@@ -6,6 +6,8 @@ The idea of the application is pretty simple - we make a call to an API, which t
 
 ## Links
 
+- [Project Pitch Video](https://drive.google.com/file/d/1xiu3OVPu4u-iwj2VboMx-CKsyjisDBK9/view) Here I present the project and talk about some challenges I faced 
+
 - [Figma Design](https://www.figma.com/file/DTojSwldenF9UPKQZd6RRb/Sprint-10%3A-WTWR)
 
 - [Github pages](https://glpsch.github.io/se_project_react/)
