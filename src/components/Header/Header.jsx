@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import "./Header.css";
 import avatar from "../../images/av.jpg";
-import logo from "../../images/logo.svg";
+import logo from "../../images/Logo.svg";
 import ToggleSwitch from "../ToggleSwitch/ToggleSwitch";
 
 function Header({ onAddClick, weatherData }) {

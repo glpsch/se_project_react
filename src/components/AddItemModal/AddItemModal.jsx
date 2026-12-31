@@ -4,7 +4,7 @@ import { useForm } from "../../hooks/useForm";
 const defaultValues = {
   name: "",
   imageUrl: "",
-  weather: "hot",
+  weather: "",
 };
 
 const AddItemModal = ({ isOpen, onAddItem, onClose }) => {

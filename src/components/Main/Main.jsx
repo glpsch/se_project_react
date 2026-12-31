@@ -11,6 +11,12 @@ function Main({ weatherData, clothingItems, onCardClick, weatherError }) {
     ? Math.round(weatherData.temperature[currentTemperatureUnit])
     : null;
 
+    const filteredClothingItems = weatherData
+    ? clothingItems.filter(
+        (item) => item.weather.toLowerCase() === weatherData.type
+      )
+    : [];
+
   return (
     <main>
       <WeatherCard
@@ -28,7 +34,7 @@ function Main({ weatherData, clothingItems, onCardClick, weatherError }) {
             : "Loading weather..."}
         </p>
         <ul className="cards__list">
-          {clothingItems.map((item) => (
+          {filteredClothingItems.map((item) => (
             <ItemCard key={item._id} item={item} onCardClick={onCardClick} />
           ))}
         </ul>

@@ -49,12 +49,6 @@ function App() {
     setCurrentTemperatureUnit(currentTemperatureUnit === "F" ? "C" : "F");
   };
 
-  const filteredClothingItems = weatherData
-    ? clothingItems.filter(
-        (item) => item.weather.toLowerCase() === weatherData.type
-      )
-    : [];
-
   const handleAddClick = () => {
     setActiveModal("add-garment");
   };
@@ -108,7 +102,7 @@ function App() {
               element={
                 <Main
                   weatherData={weatherData}
-                  clothingItems={filteredClothingItems}
+                  clothingItems={clothingItems}
                   onCardClick={handleCardClick}
                   weatherError={weatherError}
                 />
